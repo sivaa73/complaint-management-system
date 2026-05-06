@@ -321,3 +321,13 @@ Mini Project — Complaint Management System
 - The project runs fully offline using XAMPP — no internet needed after setup
 - All CRUD operations reflect instantly in the MySQL database
 - Tested on PHP 7.x and above
+
+  
+<img width="1366" height="635" alt="dashboard" src="https://github.com/user-attachments/assets/bf3c595d-de83-4992-bca6-d97ab51655a1" />
+<img width="1366" height="637" alt="feedback" src="https://github.com/user-attachments/assets/78ea90eb-21e1-44a4-895e-6c6759a817bf" />
+<img width="1366" height="641" alt="actions" src="https://github.com/user-attachments/assets/8e1e0f6c-ba0c-4b17-86e4-6e88792f8c7c" />
+<img width="1366" height="643" alt="users" src="https://github.com/user-attachments/assets/6c034652-67ae-4766-9187-21be1217b8d3" />
+<img width="1366" height="639" alt="dept" src="https://github.com/user-attachments/assets/37b46641-e371-4d65-adc3-caaecd755ca4" />
+<img width="1366" height="635" alt="complaint" src="https://github.com/user-attachments/assets/5fef9b78-b283-4d9a-8df4-e7a0a2576bd0" />
+<img width="5608" height="2560" alt="ERDcomplaint" src="https://github.com/user-attachments/assets/97ec1933-5d7d-4bbc-93d3-52a0b7c102fc" />
+
